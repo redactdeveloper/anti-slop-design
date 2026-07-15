@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 redactdeveloper
+# SPDX-License-Identifier: MPL-2.0
+
+interface:
+  display_name: "Anti-Slop Design"
+  short_description: "Apply deliberate, non-generic interface design"
+  default_prompt: "Use $anti-slop-design to design and review this interface for generic AI patterns."
+
+policy:
+  allow_implicit_invocation: false
