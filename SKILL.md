@@ -1,6 +1,6 @@
 ---
 name: anti-slop-design
-description: Apply the bundled Russian anti-slop design framework when explicitly asked to design, build, or review a user interface for generic AI-looking patterns, weak visual hierarchy, incoherent styling, accessibility issues, or low-quality motion and interaction.
+description: Apply the bundled Russian anti-slop design framework when explicitly asked to design, build, or review a user interface for generic AI-looking patterns, weak visual hierarchy, incoherent styling, accessibility issues, or low-quality motion and interaction. Use only when invoked as $anti-slop-design in Codex, /anti-slop-design in Claude Code, or directly requested by the user.
 ---
 
 <!-- SPDX-FileCopyrightText: 2026 redactdeveloper -->

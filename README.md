@@ -4,7 +4,7 @@
 
 ## Русский
 
-`anti-slop-design` — skill для OpenAI Codex, помогающий создавать и ревьюить интерфейсы без шаблонной AI-эстетики.
+`anti-slop-design` — общий skill для OpenAI Codex и Claude Code, помогающий создавать и ревьюить интерфейсы без шаблонной AI-эстетики.
 
 Skill заставляет оценивать не только отдельные цвета, карточки или эффекты, но и концепцию целиком:
 
@@ -17,23 +17,36 @@ Skill заставляет оценивать не только отдельны
 
 Подробный русскоязычный стандарт находится в `references/slop.md`. Он был специально отредактирован для этого skill: повторяющиеся правила объединены, сторонние сайты, рекламные рекомендации, команды установки и истории чужих проектов удалены.
 
-### Установка
+### Установка в Codex
 
 ```bash
 git clone https://github.com/redactdeveloper/anti-slop-design.git ~/.codex/skills/anti-slop-design
 ```
 
-Откройте новую сессию Codex и вызовите:
+### Установка в Claude Code
+
+```bash
+git clone https://github.com/redactdeveloper/anti-slop-design.git ~/.claude/skills/anti-slop-design
+```
+
+Если skill уже установлен для Codex, второй clone не нужен:
+
+```bash
+ln -s ~/.codex/skills/anti-slop-design ~/.claude/skills/anti-slop-design
+```
+
+Откройте новую сессию или перезагрузите skills, затем вызовите:
 
 ```text
-$anti-slop-design Спроектируй или проверь этот интерфейс...
+Codex:       $anti-slop-design Спроектируй или проверь этот интерфейс...
+Claude Code: /anti-slop-design Спроектируй или проверь этот интерфейс...
 ```
 
 ### Содержимое
 
 - `SKILL.md` — workflow skill
 - `references/slop.md` — полный русский anti-slop стандарт
-- `agents/openai.yaml` — метаданные Codex
+- `agents/openai.yaml` — UI-метаданные Codex; Claude Code использует общий `SKILL.md`
 
 ### Автор
 
@@ -47,7 +60,7 @@ Mozilla Public License 2.0 (`MPL-2.0`). Изменённые MPL-файлы пр
 
 ## English
 
-`anti-slop-design` is an OpenAI Codex skill for designing and reviewing interfaces without generic AI aesthetics.
+`anti-slop-design` is a shared OpenAI Codex and Claude Code skill for designing and reviewing interfaces without generic AI aesthetics.
 
 The skill reviews the complete design concept rather than isolated colors, cards, or effects:
 
@@ -60,23 +73,36 @@ The skill reviews the complete design concept rather than isolated colors, cards
 
 The detailed Russian-language framework is stored in `references/slop.md`. It was editorially rewritten for this skill: duplicate rules were consolidated, while third-party sites, promotional recommendations, installation commands, and external project stories were removed.
 
-### Installation
+### Install for Codex
 
 ```bash
 git clone https://github.com/redactdeveloper/anti-slop-design.git ~/.codex/skills/anti-slop-design
 ```
 
-Start a new Codex session and invoke:
+### Install for Claude Code
+
+```bash
+git clone https://github.com/redactdeveloper/anti-slop-design.git ~/.claude/skills/anti-slop-design
+```
+
+If the skill is already installed for Codex, reuse the same checkout:
+
+```bash
+ln -s ~/.codex/skills/anti-slop-design ~/.claude/skills/anti-slop-design
+```
+
+Start a new session or reload skills, then invoke:
 
 ```text
-$anti-slop-design Design or review this interface...
+Codex:       $anti-slop-design Design or review this interface...
+Claude Code: /anti-slop-design Design or review this interface...
 ```
 
 ### Contents
 
 - `SKILL.md` — skill workflow
 - `references/slop.md` — complete Russian anti-slop framework
-- `agents/openai.yaml` — Codex metadata
+- `agents/openai.yaml` — Codex UI metadata; Claude Code uses the shared `SKILL.md`
 
 ### Author
 
